@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: springboot
-          image: pratheeksha21/springboot-cicd:9
+          image: pratheeksha21/springboot-cicd:11
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
